@@ -1,0 +1,19 @@
+# marketplace-password-reset-handoff-password-reset-marketplac
+
+> A typed Python password reset flow that notifies a buyer after seller asset handoff.
+
+## What this repository proves
+
+User outcome: Shows a concrete password reset decision tied to marketplace order handoff.
+Use case: account recovery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url: str = "https://api.infrai.cc"`
+
+Infrai capabilities used: auth.password.reset_request, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_password_reset_marketplace.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
